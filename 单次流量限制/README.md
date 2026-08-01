@@ -33,6 +33,18 @@
    - 点击 `Add variable`，选择 `Plain text`。
    - **Variable name** 必须填写：`DAILY_QUOTA_MB`。
    - **Value** 填写你需要限制的**每日单 IP 最大流量 (MB)**，例如 `10`（如不设置则默认为 10MB）。
+   - **`ACCESS_PASSWORD`** (推荐)
+   - **说明**: 站点的全局访问密码。
+   - **示例值**: `mysec123`（设置后，必须在访问链接中携带此密码才能使用）。
+
+如果你设置了 `ACCESS_PASSWORD=mysec123`，你的访问姿势必须如下：
+
+### 1. 访问网页面板
+在浏览器中打开：
+```text
+https://你的自定义域名或worker域名.workers.dev/?pwd=mysec123
+```
+*（如果忘记加 `?pwd=...`，页面将直接拒绝访问。）*
 5. 点击底部的 **Deploy (保存并部署)**。
 
 ### 第三步：应用源码
